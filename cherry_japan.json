@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "dashboard": "cherry_japan",
-  "updated_at": "2026-12-24T02:59:47Z",
-  "updated_by": "dashboard_data.R on Kim's computer",
+  "updated_at": "2026-12-24T03:19:42Z",
+  "updated_by": "Claude, cloud session (first test of a push with Kim's computer out of the loop)",
   "note": "The places table is a first draft and hasn't been checked.",
   "forecast": {
-    "checked_at": null,
+    "checked_at": "2026-12-24T03:19:42Z",
     "series": [
       {
         "issued": "2026-12-17",
