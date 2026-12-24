@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "dashboard": "cherry_japan",
-  "updated_at": "2026-12-24T03:20:36Z",
-  "updated_by": "dashboard_data.R on Kim's computer",
+  "updated_at": "2026-12-24T06:51:08Z",
+  "updated_by": "scheduled task (cloud)",
   "note": "The places table is a first draft and hasn't been checked.",
   "forecast": {
-    "checked_at": "2026-12-24T03:19:42Z",
+    "checked_at": "2026-12-24T06:51:08Z",
     "series": [
       {
         "issued": "2026-12-17",
