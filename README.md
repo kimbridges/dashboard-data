@@ -20,6 +20,22 @@ Read by the Cherry Japan 2027 dashboard.
 `dashboard_data.R` lives with the cherry_japan project on Kim's computer.
 When it pushes, it keeps any forecast rows and announced dates already here.
 
+## cherry_dts.json
+
+Read by the same dashboard, which uses it to work out its own estimate of the opening dates.
+
+| Part | What it holds |
+|---|---|
+| `k`, `start`, `slope`, `threshold`, `usual_winter` | The method's fitted settings for each city: the temperature constant, the day the count begins, how far a warm winter moves that day, the sum to reach, and the usual December-January temperature |
+| `ranges` | How far off the method was at each point of past seasons (1984 to 2026). This sets the date range the page shows |
+| `station` | This season's daily mean temperatures at the city's weather station, so far |
+| `members` | Daily temperatures of the last 15 seasons, used in turn for weather not yet known |
+| `offset` | What to add to an Open-Meteo temperature to bring it to the station's level, by month |
+| `check` | Worked cases, so the page can confirm its arithmetic matches the R code |
+
+Written by `cherry_dts_estimate.R` (cherry_japan project, Kim's computer). The page fills in the days
+after the last station reading from Open-Meteo, so it keeps working when this file isn't refreshed.
+
 ## Rules for an update
 
 - Forecast rows are added, never removed or changed.
