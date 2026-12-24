@@ -1,0 +1,555 @@
+{
+  "schema": 1,
+  "dashboard": "cherry_japan",
+  "updated_at": "2026-12-24T02:59:47Z",
+  "updated_by": "dashboard_data.R on Kim's computer",
+  "note": "The places table is a first draft and hasn't been checked.",
+  "forecast": {
+    "checked_at": null,
+    "series": [
+      {
+        "issued": "2026-12-17",
+        "source": "JMC",
+        "tokyo_open": "2027-03-19",
+        "tokyo_full": "2027-03-27",
+        "kyoto_open": "2027-03-24",
+        "kyoto_full": "2027-04-01"
+      }
+    ]
+  },
+  "actual": {
+    "tokyo_open": null,
+    "kyoto_open": null
+  },
+  "history": {
+    "years": "2011-2026",
+    "Tokyo": {
+      "earliest": "2027-03-14",
+      "latest": "2027-03-31",
+      "normal": "2027-03-24"
+    },
+    "Kyoto": {
+      "earliest": "2027-03-16",
+      "latest": "2027-04-03",
+      "normal": "2027-03-26"
+    }
+  },
+  "places": [
+    {
+      "city": "Tokyo",
+      "place": "Ueno Park",
+      "kind": "early",
+      "item": "Kanhizakura",
+      "d_from": -18,
+      "d_to": -4,
+      "basis": "T",
+      "proxy": "no"
+    },
+    {
+      "city": "Tokyo",
+      "place": "Ueno Park",
+      "kind": "main",
+      "item": "Somei-yoshino (about 800 cherry trees in the park)",
+      "d_from": 3,
+      "d_to": 11,
+      "basis": "T",
+      "proxy": "no"
+    },
+    {
+      "city": "Tokyo",
+      "place": "Ueno Park",
+      "kind": "weeping",
+      "item": "Yae-beni-shidare at Kiyomizu Kannon-do",
+      "d_from": 9,
+      "d_to": 18,
+      "basis": "T",
+      "proxy": "no"
+    },
+    {
+      "city": "Tokyo",
+      "place": "Ueno Park",
+      "kind": "late",
+      "item": "Ichiyo; Kanzan; Ukon",
+      "d_from": 17,
+      "d_to": 28,
+      "basis": "T",
+      "proxy": "no"
+    },
+    {
+      "city": "Tokyo",
+      "place": "Shinjuku Gyoen",
+      "kind": "early",
+      "item": "Takato-kohigan; Yoko",
+      "d_from": -8,
+      "d_to": 2,
+      "basis": "O",
+      "proxy": "no"
+    },
+    {
+      "city": "Tokyo",
+      "place": "Shinjuku Gyoen",
+      "kind": "main",
+      "item": "Somei-yoshino (about 400); Oshima-zakura",
+      "d_from": 3,
+      "d_to": 14,
+      "basis": "T",
+      "proxy": "no"
+    },
+    {
+      "city": "Tokyo",
+      "place": "Shinjuku Gyoen",
+      "kind": "weeping",
+      "item": "Yae-beni-shidare",
+      "d_from": 9,
+      "d_to": 18,
+      "basis": "T",
+      "proxy": "no"
+    },
+    {
+      "city": "Tokyo",
+      "place": "Shinjuku Gyoen",
+      "kind": "late",
+      "item": "Ichiyo (about 130); Kanzan (about 90); Shirotae; Ukon; Gyoiko; Fugenzo; Shogetsu; chrysanthemum cherries",
+      "d_from": 11,
+      "d_to": 33,
+      "basis": "T",
+      "proxy": "no"
+    },
+    {
+      "city": "Tokyo",
+      "place": "Rikugien",
+      "kind": "early",
+      "item": "The great weeping cherry (Edohigan type)",
+      "d_from": 2,
+      "d_to": 9,
+      "basis": "O",
+      "proxy": "no"
+    },
+    {
+      "city": "Tokyo",
+      "place": "Koishikawa Korakuen",
+      "kind": "early",
+      "item": "Weeping cherries (5 trees)",
+      "d_from": -4,
+      "d_to": 4,
+      "basis": "S",
+      "proxy": "no"
+    },
+    {
+      "city": "Tokyo",
+      "place": "Koishikawa Korakuen",
+      "kind": "main",
+      "item": "Somei-yoshino (11 trees)",
+      "d_from": 3,
+      "d_to": 11,
+      "basis": "T",
+      "proxy": "no"
+    },
+    {
+      "city": "Tokyo",
+      "place": "Koishikawa Botanical Garden",
+      "kind": "main",
+      "item": "Somei-yoshino grove",
+      "d_from": 3,
+      "d_to": 11,
+      "basis": "T",
+      "proxy": "no"
+    },
+    {
+      "city": "Tokyo",
+      "place": "Koishikawa Botanical Garden",
+      "kind": "late",
+      "item": "Ichiyo; Fugenzo; Nishina-zao",
+      "d_from": 17,
+      "d_to": 30,
+      "basis": "T",
+      "proxy": "no"
+    },
+    {
+      "city": "Tokyo",
+      "place": "Jindai Botanical Garden",
+      "kind": "early",
+      "item": "Okanzakura",
+      "d_from": -16,
+      "d_to": -5,
+      "basis": "T",
+      "proxy": "no"
+    },
+    {
+      "city": "Tokyo",
+      "place": "Jindai Botanical Garden",
+      "kind": "main",
+      "item": "Somei-yoshino; Jindai-akebono (original tree); Oshima-zakura",
+      "d_from": 3,
+      "d_to": 14,
+      "basis": "T",
+      "proxy": "no"
+    },
+    {
+      "city": "Tokyo",
+      "place": "Jindai Botanical Garden",
+      "kind": "weeping",
+      "item": "Yae-beni-shidare",
+      "d_from": 9,
+      "d_to": 18,
+      "basis": "T",
+      "proxy": "no"
+    },
+    {
+      "city": "Tokyo",
+      "place": "Jindai Botanical Garden",
+      "kind": "late",
+      "item": "Kanzan and other late doubles",
+      "d_from": 21,
+      "d_to": 28,
+      "basis": "T",
+      "proxy": "no"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Kyoto Gyoen",
+      "kind": "early",
+      "item": "Konoe ito-zakura; Demizu weeping cherry",
+      "d_from": -5,
+      "d_to": 7,
+      "basis": "O",
+      "proxy": "no"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Kyoto Gyoen",
+      "kind": "main",
+      "item": "Yamazakura; Oshima-zakura",
+      "d_from": -5,
+      "d_to": 15,
+      "basis": "S",
+      "proxy": "no"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Kyoto Gyoen",
+      "kind": "weeping",
+      "item": "Yae-beni-shidare at the Konoe site",
+      "d_from": 9,
+      "d_to": 18,
+      "basis": "T",
+      "proxy": "no"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Kyoto Gyoen",
+      "kind": "late",
+      "item": "Demizu stream: Kanzan; Fugenzo; Shogetsu; Gyoiko",
+      "d_from": 20,
+      "d_to": 31,
+      "basis": "T",
+      "proxy": "no"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Hirano Shrine",
+      "kind": "early",
+      "item": "Sakigake (single weeping)",
+      "d_from": -8,
+      "d_to": 2,
+      "basis": "S",
+      "proxy": "no"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Hirano Shrine",
+      "kind": "main",
+      "item": "Somei-yoshino",
+      "d_from": 3,
+      "d_to": 11,
+      "basis": "T",
+      "proxy": "no"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Hirano Shrine",
+      "kind": "late",
+      "item": "Nezame; Imose; Tsukubane; Taoyame; Gyoiko and others (about 60 kinds in all)",
+      "d_from": 10,
+      "d_to": 30,
+      "basis": "S",
+      "proxy": "no"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Nijo Castle",
+      "kind": "early",
+      "item": "Kanhizakura",
+      "d_from": -18,
+      "d_to": -4,
+      "basis": "T",
+      "proxy": "no"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Nijo Castle",
+      "kind": "main",
+      "item": "Somei-yoshino; Yamazakura",
+      "d_from": 3,
+      "d_to": 11,
+      "basis": "T",
+      "proxy": "no"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Nijo Castle",
+      "kind": "weeping",
+      "item": "Weeping cherries (type not named in the source)",
+      "d_from": 9,
+      "d_to": 18,
+      "basis": "T",
+      "proxy": "yes"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Nijo Castle",
+      "kind": "late",
+      "item": "Sato-zakura (cultivars not named in the source)",
+      "d_from": 17,
+      "d_to": 28,
+      "basis": "T",
+      "proxy": "yes"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Kyoto Botanical Garden",
+      "kind": "early",
+      "item": "Kanhizakura",
+      "d_from": -18,
+      "d_to": -4,
+      "basis": "T",
+      "proxy": "no"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Kyoto Botanical Garden",
+      "kind": "main",
+      "item": "Somei-yoshino",
+      "d_from": 3,
+      "d_to": 11,
+      "basis": "T",
+      "proxy": "no"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Kyoto Botanical Garden",
+      "kind": "weeping",
+      "item": "Yae-beni-shidare",
+      "d_from": 9,
+      "d_to": 18,
+      "basis": "T",
+      "proxy": "no"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Kyoto Botanical Garden",
+      "kind": "late",
+      "item": "Sato-zakura collection: Ukon; Kanzan; Taihaku; chrysanthemum cherries",
+      "d_from": 18,
+      "d_to": 33,
+      "basis": "T",
+      "proxy": "no"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Daigo-ji",
+      "kind": "early",
+      "item": "Weeping cherries (Reihokan; Sanbo-in)",
+      "d_from": -2,
+      "d_to": 8,
+      "basis": "S",
+      "proxy": "no"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Daigo-ji",
+      "kind": "main",
+      "item": "Somei-yoshino; Yamazakura",
+      "d_from": 3,
+      "d_to": 11,
+      "basis": "T",
+      "proxy": "no"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Heian Shrine",
+      "kind": "weeping",
+      "item": "Yae-beni-shidare (about 150 in the garden)",
+      "d_from": 9,
+      "d_to": 18,
+      "basis": "T",
+      "proxy": "no"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Haradani-en",
+      "kind": "weeping",
+      "item": "Yae-beni-shidare (the main planting; a hill garden)",
+      "d_from": 10,
+      "d_to": 22,
+      "basis": "S",
+      "proxy": "no"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Haradani-en",
+      "kind": "late",
+      "item": "Chrysanthemum; green and yellow cherries",
+      "d_from": 20,
+      "d_to": 30,
+      "basis": "S",
+      "proxy": "no"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Ninna-ji",
+      "kind": "late",
+      "item": "Omuro-zakura (about 200)",
+      "d_from": 14,
+      "d_to": 24,
+      "basis": "S",
+      "proxy": "no"
+    }
+  ],
+  "crowding": [
+    {
+      "city": "Tokyo",
+      "place": "Ueno Park",
+      "weekday": 3,
+      "weekend": 4,
+      "read": "fetch",
+      "entry_note": "free; always open"
+    },
+    {
+      "city": "Tokyo",
+      "place": "Shinjuku Gyoen",
+      "weekday": 4,
+      "weekend": 4,
+      "read": "fetch",
+      "entry_note": "500 yen; booked entry was planned for March and April in 2026"
+    },
+    {
+      "city": "Tokyo",
+      "place": "Rikugien",
+      "weekday": 3,
+      "weekend": 3,
+      "read": "raw",
+      "entry_note": "300 yen"
+    },
+    {
+      "city": "Tokyo",
+      "place": "Koishikawa Korakuen",
+      "weekday": 2,
+      "weekend": 4,
+      "read": "raw",
+      "entry_note": "300 yen"
+    },
+    {
+      "city": "Tokyo",
+      "place": "Koishikawa Botanical Garden",
+      "weekday": null,
+      "weekend": null,
+      "read": "none",
+      "entry_note": "not rated"
+    },
+    {
+      "city": "Tokyo",
+      "place": "Jindai Botanical Garden",
+      "weekday": 1,
+      "weekend": 2,
+      "read": "fetch",
+      "entry_note": "500 yen; closed on Mondays"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Kyoto Gyoen",
+      "weekday": 4,
+      "weekend": 4,
+      "read": "fetch",
+      "entry_note": "free; always open (the rating is on the page for its weeping cherries)"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Hirano Shrine",
+      "weekday": 2,
+      "weekend": 2,
+      "read": "fetch",
+      "entry_note": "grounds free; part 500 yen; open 6:00 to 21:00 in the season"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Nijo Castle",
+      "weekday": 2,
+      "weekend": 3,
+      "read": "raw",
+      "entry_note": "1300 yen"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Kyoto Botanical Garden",
+      "weekday": 1,
+      "weekend": 2,
+      "read": "raw",
+      "entry_note": "500 yen"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Daigo-ji",
+      "weekday": 2,
+      "weekend": 3,
+      "read": "raw",
+      "entry_note": "1800 yen for the three areas in spring"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Heian Shrine",
+      "weekday": 3,
+      "weekend": 3,
+      "read": "fetch",
+      "entry_note": "garden 600 yen"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Haradani-en",
+      "weekday": null,
+      "weekend": null,
+      "read": "none",
+      "entry_note": "not rated; the fee changes with the bloom"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Ninna-ji",
+      "weekday": 2,
+      "weekend": 2,
+      "read": "fetch",
+      "entry_note": "800 yen in the season"
+    }
+  ],
+  "sources": [
+    {
+      "what": "forecast",
+      "name": "Japan Meteorological Corporation",
+      "url": "https://n-kishou.com/corp/news-contents/sakura/?lang=en"
+    },
+    {
+      "what": "observed",
+      "name": "Japan Meteorological Agency",
+      "url": "https://www.data.jma.go.jp/sakura/data/index.html"
+    },
+    {
+      "what": "varieties",
+      "name": "Tachikawa 1995-2004 (Tama Forest Science Garden)",
+      "url": null
+    },
+    {
+      "what": "crowding",
+      "name": "Weathernews 2026 pages",
+      "url": "https://weathernews.jp/sakura/"
+    }
+  ]
+}
