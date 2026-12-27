@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "dashboard": "cherry_japan",
-  "updated_at": "2026-12-24T06:51:08Z",
-  "updated_by": "scheduled task (cloud)",
-  "note": "The places table is a first draft and hasn't been checked.",
+  "updated_at": "2026-12-27T02:17:26Z",
+  "updated_by": "dashboard_data.R on Kim's computer",
+  "note": "The places table rests on each place's listings and on average dates. We'll check it on the ground during the trip.",
   "forecast": {
     "checked_at": "2026-12-24T06:51:08Z",
     "series": [
@@ -148,8 +148,18 @@
     {
       "city": "Tokyo",
       "place": "Koishikawa Botanical Garden",
+      "kind": "early",
+      "item": "Kanzakura (post 33); Kanhizakura (post 11)",
+      "d_from": -41,
+      "d_to": -4,
+      "basis": "T",
+      "proxy": "no"
+    },
+    {
+      "city": "Tokyo",
+      "place": "Koishikawa Botanical Garden",
       "kind": "main",
-      "item": "Somei-yoshino grove",
+      "item": "Somei-yoshino grove (no. 13 on the garden's map)",
       "d_from": 3,
       "d_to": 11,
       "basis": "T",
@@ -414,6 +424,36 @@
       "d_to": 24,
       "basis": "S",
       "proxy": "no"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Maruyama Park",
+      "kind": "early",
+      "item": "Gion weeping cherry (single white weeping Higan; the second tree)",
+      "d_from": 3,
+      "d_to": 10,
+      "basis": "O",
+      "proxy": "no"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Maruyama Park",
+      "kind": "main",
+      "item": "Somei-yoshino; Yamazakura (about 680 cherry trees in the park)",
+      "d_from": 3,
+      "d_to": 11,
+      "basis": "T",
+      "proxy": "no"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Maruyama Park",
+      "kind": "weeping",
+      "item": "Double weeping cherries (Yae-shidare)",
+      "d_from": 9,
+      "d_to": 18,
+      "basis": "T",
+      "proxy": "yes"
     }
   ],
   "crowding": [
@@ -528,6 +568,14 @@
       "weekend": 2,
       "read": "fetch",
       "entry_note": "800 yen in the season"
+    },
+    {
+      "city": "Kyoto",
+      "place": "Maruyama Park",
+      "weekday": 2,
+      "weekend": 3,
+      "read": "raw",
+      "entry_note": "free; always open; the weeping cherry is lit at night in the season"
     }
   ],
   "sources": [
@@ -543,8 +591,8 @@
     },
     {
       "what": "varieties",
-      "name": "Tachikawa 1995-2004 (Tama Forest Science Garden)",
-      "url": null
+      "name": "Iijima 2004 (fifty cultivars at Tachikawa 1995 to 2004)",
+      "url": "https://www.tokyo-aff.or.jp/uploaded/attachment/7497.pdf"
     },
     {
       "what": "crowding",
