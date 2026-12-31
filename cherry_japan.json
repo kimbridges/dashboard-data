@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "dashboard": "cherry_japan",
-  "updated_at": "2026-12-28T06:51:22Z",
+  "updated_at": "2026-12-31T06:51:12Z",
   "updated_by": "scheduled task (cloud)",
   "note": "The places table rests on each place's listings and on average dates. We'll check it on the ground during the trip.",
   "forecast": {
-    "checked_at": "2026-12-28T06:51:22Z",
+    "checked_at": "2026-12-31T06:51:12Z",
     "series": [
       {
         "issued": "2026-12-17",
